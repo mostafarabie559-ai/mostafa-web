@@ -1,0 +1,125 @@
+/* Reset بسيط */
+* {
+  box-sizing: border-box;
+}
+
+/* الجسم */
+body {
+  background-color: rgb(14, 76, 117);
+  margin: 0;
+  padding: 15px;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== H1 ===== */
+h1 {
+  font-size: clamp(20px, 5vw, 28px);
+  font-weight: bold;
+  text-align: center;
+
+  color: #1e3c72;
+  background-color: #dbe6f7;
+
+  border: 3px solid #2a5298;
+  border-radius: 12px;
+
+  padding: 12px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: fit-content;
+  max-width: 100%;
+  margin: 20px auto;
+
+  animation: fadeInMove 2.5s ease forwards,
+             pulse 4s infinite;
+}
+
+/* ===== H2 ===== */
+h2 {
+  background-color: rgb(179, 179, 238);
+  padding: 15px;
+  border: 3px solid rgb(167, 167, 223);
+  border-radius: 10px;
+
+  max-width: 100%;
+  margin: 15px auto;
+  text-align: center;
+}
+
+/* ===== UL ===== */
+ul {
+  background-color: rgb(179, 179, 228);
+  padding: 15px;
+  border: 3px solid rgb(167, 167, 223);
+  border-radius: 10px;
+
+  max-width: 100%;
+  margin: 15px auto;
+}
+
+/* ===== P ===== */
+p {
+  background-color: rgb(155, 155, 190);
+  padding: 15px;
+  border: 3px solid rgb(166, 166, 247);
+  border-radius: 10px;
+
+  max-width: 100%;
+  margin: 15px auto;
+  line-height: 1.6;
+}
+
+/* ===== Links ===== */
+a {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 2px solid rgb(233, 233, 241);
+  border-radius: 8px;
+
+  color: black;
+  background-color: #2a5298;
+  text-decoration: none;
+}
+
+/* ===== Images ===== */
+img {
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: 20px auto;
+
+  opacity: 0.85;
+  transition: all 0.7s ease-in-out;
+}
+
+img:hover {
+  opacity: 1;
+  transform: translateY(-10px);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInMove {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 5px rgba(42, 82, 152, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(42, 82, 152, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 5px rgba(42, 82, 152, 0.4);
+  }
+}
